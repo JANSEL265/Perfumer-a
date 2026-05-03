@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<!--<>-->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Pratica de programacion #1</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+    <header>
+
+        <i>
+            <h1 class="tit"><mark> |Perfumería| </mark></h1>
+        </i>
+
+        <hr>
+
+        <!--  Fuentes
+        <p> hol </p>
+    <strong> hola klk </strong>
+    <br>
+    <del>gjhcghghjg</del>
+    -->
+        <!-- Imagen
+        <img src="css/Rud.jpg" alt="Una Imagen de rudeus">
+-->
+
+    </header>
+
+    <nav>
+        <button class="men" onclick="accion()">Menu</button>
+        <a href="#" class="ancle desaparece">Inicio</a>
+        <a href="#" class="ancle desaparece">Nosotros</a>
+        <a href="#" class="ancle desaparece">Sobre Mi </a>
+    </nav>
+
+    <!--
+    <section class="padre">
+
+        <p class="columna">Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni nam laborum quod ipsa alias
+            illo sunt
+            esse,
+            laudantium veritatis minus vel dicta quisquam voluptatibus numquam sapiente molestias nihil itaque quam.
+        </p>
+
+        <p class="columna">Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni nam laborum quod ipsa alias
+            illo sunt
+            esse,
+            laudantium veritatis minus vel dicta quisquam voluptatibus numquam sapiente molestias nihil itaque quam.
+        </p>
+
+        <p class="columna">Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni nam laborum quod ipsa alias
+            illo sunt
+            esse,
+            laudantium veritatis minus vel dicta quisquam voluptatibus numquam sapiente molestias nihil itaque quam.
+        </p>
+    </section>
+-->
+
+
+    <section class="container flex text-center">
+
+        <div class="columna">
+            <h2 class="azul"> Paisaje Oceanico </h2>
+            <p class="costo"> $260 </p>
+            <p> Perfume Con un Intenso aroma al Oceano de Nuestro Planeta</p>
+            <hr>
+            <p> Un Perfume con un olor similar</p>
+            <p> al oceano con un toque salado</p>
+            <p> Y con una gran area de olor.</p>
+            <hr>
+            <a href="#" class="btn-costo"> Comprar </a>
+        </div>
+
+        <br>
+
+        <div class="columna">
+            <h2 class="rosa"> Flor De Cerezo </h2>
+            <p class="costo"> $375 </p>
+            <p> Perfume con un olor dulze y suave como una Flor De Cerezo</p>
+            <hr>
+            <p> Un Perfume con un suave aroma </p>
+            <p> con un ligero pero notable aroma</p>
+            <p> Y es perfecto para citas <em>elegantes</em> </p>
+            <hr>
+            <a href="#" class="btn-costo"> Comprar </a>
+        </div>
+
+        <br>
+
+        <div class="columna">
+            <h2 class="verde"> Pradera Salvaje </h2>
+            <p class="costo"> $300 </p>
+            <p> Perfume con un olor mas natural y fresco </p>
+            <hr>
+            <p> Un Perfume para crear un ambiente</p>
+            <p> Unico y tranquilo para resaltar </p>
+            <p> Y conectar con tus raices </p>
+            <hr>
+            <a href="#" class="btn-costo"> Comprar </a>
+        </div>
+
+    </section>
+
+
+    <br> <button class="topa"> Topame :3 </button>
+
+    <aside>
+        <p id="publicidad"> Publicidad </p>
+        <p class="blanco">Nuestra empresa tiene productos de calidad y llegan todos los pedidos con un maximo de 3 dias.
+            <br>
+            Y espero no se ande tomando esto enserio por que solo es una practica, y todo aca obviamente es inventado :)
+        </p>
+        <br>
+    </aside>
+
+    <footer>
+        <p class="jan"> Creado por :
+            <em class="ja"> JANSEL </em>
+        </p>
+    </footer>
+
+    <script>
+        function accion() {
+            console.log('Esta funcionando mi boton');
+
+            var ancla = document.getElementsByClassName('ancle');
+            for (var i = 0; i < ancla.length; i++) {
+                ancla[i].classList.toggle('desaparece');
+            }
+        }
+    </script>
+</body>
+
+</html>
